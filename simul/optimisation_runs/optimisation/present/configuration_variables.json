@@ -1,0 +1,52 @@
+{
+  "variables_variees": {
+    "WallThickness": {
+      "min": 0.2,
+      "max": 0.6
+    },
+    "WallAbsorptance": {
+      "min": 0.4,
+      "max": 0.9
+    },
+    "RoofAbsorptance": {
+      "min": 0.2,
+      "max": 0.9
+    },
+    "WindowToWallRatio": {
+      "min": 0.1,
+      "max": 0.4
+    },
+    "CementRatio": {
+      "min": 0.04,
+      "max": 0.1
+    },
+    "RoofInsulation": {
+      "min": 0.0,
+      "max": 0.1
+    }
+  },
+  "variables_figees": {
+    "VentilationDay": 2.75,
+    "VentilationNight": 5.0,
+    "WallDensity": 1950.0,
+    "RoofDensity": 2200.0,
+    "OverhangDepth": 0.6,
+    "GlazingSHGC": 0.475
+  },
+  "climat": "Présent",
+  "fichiers_meteo": {
+    "Dakar": "simul/weather_files/SEN_Dakar.616410_IWEC.epw",
+    "Matam": "simul/weather_files/SEN_MT_Matam.616300_TMYx.epw",
+    "Saint-Louis": "simul/weather_files/SEN_SL_Saint.Louis.AP.616000_TMYx.epw",
+    "Tambacounda": "simul/weather_files/SEN_TC_Tambacounda.AP.616870_TMYx.epw",
+    "Kolda": "simul/weather_files/SEN_KD_Kolda.616980_TMYx.epw",
+    "Ziguinchor": "simul/weather_files/SEN_ZG_Ziguinchor.AP.616950_TMYx.epw"
+  },
+  "POP_SIZE": 6,
+  "N_GEN": 40,
+  "SEEDS": [
+    1,
+    2,
+    3
+  ]
+}

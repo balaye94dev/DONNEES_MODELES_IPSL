@@ -37,7 +37,7 @@ cities = {
 }
 
 
-BASE_OUTPUT = "simul/optimisation_runs"
+BASE_OUTPUT = "simul/optimisation_runs/runs"
 os.makedirs(BASE_OUTPUT, exist_ok=True)
 
 CACHE = {}

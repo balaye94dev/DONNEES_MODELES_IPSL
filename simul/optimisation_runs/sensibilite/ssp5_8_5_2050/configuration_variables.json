@@ -1,0 +1,64 @@
+{
+  "variables_variees": {
+    "VentilationDay": {
+      "min": 0.5,
+      "max": 5.0
+    },
+    "VentilationNight": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "WallThickness": {
+      "min": 0.2,
+      "max": 0.6
+    },
+    "WallAbsorptance": {
+      "min": 0.4,
+      "max": 0.9
+    },
+    "RoofAbsorptance": {
+      "min": 0.2,
+      "max": 0.9
+    },
+    "WallDensity": {
+      "min": 1700.0,
+      "max": 2200.0
+    },
+    "RoofDensity": {
+      "min": 2000.0,
+      "max": 2400.0
+    },
+    "WindowToWallRatio": {
+      "min": 0.1,
+      "max": 0.4
+    },
+    "OverhangDepth": {
+      "min": 0.0,
+      "max": 1.2
+    },
+    "GlazingSHGC": {
+      "min": 0.25,
+      "max": 0.7
+    },
+    "CementRatio": {
+      "min": 0.04,
+      "max": 0.1
+    },
+    "RoofInsulation": {
+      "min": 0.0,
+      "max": 0.1
+    }
+  },
+  "variables_figees": {},
+  "climat": "SSP5-8.5-2050",
+  "fichiers_meteo": {
+    "Dakar": "simul/weather_files/SEN_-_DAKAR_Ensemble_rcp85_2050.epw",
+    "Matam": "simul/weather_files/SEN_MT_Matam_Ensemble_rcp85_2050.epw",
+    "Saint-Louis": "simul/weather_files/SEN_SL_Saint.Louis.AP_Ensemble_rcp85_2050.epw",
+    "Tambacounda": "simul/weather_files/SEN_TC_Tambacounda.AP_Ensemble_rcp85_2050.epw",
+    "Kolda": "simul/weather_files/SEN_KD_Kolda_Ensemble_rcp85_2050.epw",
+    "Ziguinchor": "simul/weather_files/SEN_ZG_Ziguinchor.AP_Ensemble_rcp85_2050.epw"
+  },
+  "N_SOBOL": 128,
+  "SOBOL_SEED": 1
+}

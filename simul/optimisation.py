@@ -28,12 +28,12 @@ IDF.setiddname(IDD)
 # ==============================
 
 cities = {
-    "Dakar":       "simul/weather_files/Future/SEN_Dakar.616410_IWEC.epw",
-    "Matam":       "simul/weather_files/Future/SEN_MT_Matam.616300_TMYx.epw",
-    "Saint-Louis": "simul/weather_files/Future/SEN_SL_Saint.Louis.AP.616000_TMYx.epw",
-    "Tambacounda": "simul/weather_files/Future/SEN_TC_Tambacounda.AP.616870_TMYx.epw",
-    "Kolda":       "simul/weather_files/Future/SEN_KD_Kolda.616980_TMYx.epw",
-    "Ziguinchor":  "simul/weather_files/Future/SEN_ZG_Ziguinchor.AP.616950_TMYx.epw",
+    "Dakar":       "simul/weather_files/SEN_Dakar.616410_IWEC.epw",
+    "Matam":       "simul/weather_files/SEN_MT_Matam.616300_TMYx.epw",
+    "Saint-Louis": "simul/weather_files/SEN_SL_Saint.Louis.AP.616000_TMYx.epw",
+    "Tambacounda": "simul/weather_files/SEN_TC_Tambacounda.AP.616870_TMYx.epw",
+    "Kolda":       "simul/weather_files/SEN_KD_Kolda.616980_TMYx.epw",
+    "Ziguinchor":  "simul/weather_files/SEN_ZG_Ziguinchor.AP.616950_TMYx.epw",
 }
 
 
@@ -154,7 +154,7 @@ def compute_oh(T_int, T_ext):
     T_int = pd.Series(T_int)
     T_ext = pd.Series(T_ext)
     
-    T_rm = T_ext.rolling(720, min_periods=1).mean()
+    T_rm = T_ext.rolling(168, min_periods=1).mean()
     T_comf = 0.31 * T_rm + 17.8
     T_lim = T_comf + 3.5
      
@@ -230,8 +230,8 @@ for city, weather in cities.items():
     
     res = minimize(
         problem,
-        NSGA2(pop_size=20),
-        termination=('n_gen', 20),
+        NSGA2(pop_size=10),
+        termination=('n_gen', 40),
         seed=1,
         save_history=True,
         verbose=True
